@@ -8,8 +8,8 @@ pipeline {
 
     environment {
         // ---- CHANGE THESE TWO LINES ----
-        DOCKERHUB_USER = 'your-dockerhub-username'
-        GITHUB_REPO    = 'github.com/your-github-username/kubernetes-demo.git'
+        DOCKERHUB_USER = 'suhailmc'
+        GITHUB_REPO    = 'github.com/suhailmc05-arch/kubernetes-demo.git'
         // --------------------------------
         IMAGE_TAG      = "v${env.BUILD_NUMBER}"
         FRONTEND_IMAGE = "${DOCKERHUB_USER}/shoplite-frontend"
