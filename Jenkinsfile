@@ -82,7 +82,7 @@ pipeline {
         stage('Commit & Push Manifests') {
             when { expression { env.SKIP_BUILD != 'true' } }
             steps {
-                withCredentials([usernamePassword(credentialsId: 'github-creds',
+                withCredentials([usernamePassword(credentialsId: 'github--creds',
                                                   usernameVariable: 'GH_USER',
                                                   passwordVariable: 'GH_TOKEN')]) {
                     sh '''
