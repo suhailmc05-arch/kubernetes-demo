@@ -50,7 +50,7 @@ pipeline {
         stage('Push Images to Docker Hub') {
             when { expression { env.SKIP_BUILD != 'true' } }
             steps {
-                withCredentials([usernamePassword(credentialsId: 'dockerhub-creds',
+                withCredentials([usernamePassword(credentialsId: 'docker-creds',
                                                   usernameVariable: 'DH_USER',
                                                   passwordVariable: 'DH_TOKEN')]) {
                     sh '''
